@@ -98,7 +98,7 @@ export const insights: Insight[] = [
   },
   {
     slug: "measurement-problem-not-marketing-problem",
-    title: "When the Problem Isn't Marketing — It's Measurement",
+    title: "When the Problem Isn't Marketing: It's Measurement",
     description: "Why trustworthy tracking and attribution should be investigated before changing campaigns, audiences, or budgets.",
     category: "Measurement",
     date: "2026-06-20",

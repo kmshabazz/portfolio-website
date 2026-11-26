@@ -4,8 +4,8 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
-const title = "Kalifa Shabazz | Analytics, AI Enablement & Data Governance";
-const description = "Kalifa Shabazz works in analytics, measurement, AI enablement and data governance, and builds growth systems for brands.";
+const title = "Kalifa Shabazz | Analytics Engineering, AI Enablement & Data Governance";
+const description = "Analytics platform and AI measurement professional. I build governed data pipelines, AI agent workflows and executive reporting that leaders can trust.";
 const siteUrl = "https://kalifashabazz.com";
 
 export const metadata: Metadata = {
